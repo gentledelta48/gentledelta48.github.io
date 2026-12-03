@@ -1,0 +1,1370 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>波兰8小时大赛比赛实况拍摄在线_耐力赛事实况拍摄_波兰8小时大赛在线观看</title>
+<meta name="description" content="极点影像官方网站，专注波兰8小时大赛比赛实况拍摄在线直播与精品内容制作，为创作者与赛事品牌搭建高品质视频内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23152a3a'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23ff7a3d' stroke-width='4'/%3E%3Cpath d='M28 24l14 8-14 8z' fill='%23ff7a3d'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#152a3a;
+  --ink-2:#1f3c50;
+  --paper:#f4f7f9;
+  --line:#d6e1e8;
+  --accent:#ff7a3d;
+  --accent-2:#2b7ea1;
+  --muted:#5c7484;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 18px 40px rgba(21,42,58,.10);
+  --stick:112px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+section[id]{scroll-margin-top:var(--stick)}
+
+/* ===== 吸顶公告 + 页头 ===== */
+.stick-wrap{
+  position:sticky;top:0;z-index:80;
+}
+.notice{
+  background:linear-gradient(90deg,#152a3a,#1f3c50 55%,#274d63);
+  color:#e8f2f7;
+  font-size:13px;
+  overflow:hidden;
+}
+.notice .inner{
+  max-width:1200px;margin:0 auto;padding:8px 20px;
+  display:flex;gap:14px;align-items:center;
+  white-space:nowrap;overflow:hidden;
+}
+.notice .tag{
+  flex:none;background:var(--accent);color:#fff;font-weight:700;
+  padding:2px 9px;border-radius:999px;font-size:12px;letter-spacing:.5px;
+}
+.notice .roll{
+  overflow:hidden;flex:1;min-width:0;
+}
+.notice .roll-track{
+  display:flex;flex-direction:column;
+  animation:rollup 18s infinite;
+}
+.notice .roll-track li{padding:0;height:1.75em;line-height:1.75em;overflow:hidden;text-overflow:ellipsis}
+@keyframes rollup{
+  0%,22%{transform:translateY(0)}
+  28%,50%{transform:translateY(-1.75em)}
+  56%,78%{transform:translateY(-3.5em)}
+  84%,100%{transform:translateY(-5.25em)}
+}
+header.site{
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  max-width:1200px;margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:22px;height:64px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand .mark{
+  width:36px;height:36px;border-radius:11px;background:var(--ink);
+  display:grid;place-items:center;flex:none;
+}
+.brand .mark svg{width:20px;height:20px}
+.brand .txt strong{display:block;font-size:16px;letter-spacing:1px}
+.brand .txt span{display:block;font-size:11px;color:var(--muted);letter-spacing:2px}
+.nav-links{display:flex;gap:4px;margin-left:8px;flex-wrap:wrap}
+.nav-links a{
+  padding:7px 12px;border-radius:9px;font-size:14px;color:var(--ink-2);
+  transition:.2s;
+}
+.nav-links a:hover{background:#eaf1f5;color:var(--accent-2)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{
+  display:flex;align-items:center;gap:6px;
+  background:#eef3f6;border:1px solid var(--line);border-radius:999px;
+  padding:5px 6px 5px 14px;
+}
+.search input{
+  border:0;outline:0;background:transparent;width:150px;font-size:13px;color:var(--ink);
+}
+.search button{
+  border:0;background:var(--ink);color:#fff;border-radius:999px;
+  padding:6px 13px;font-size:12.5px;
+}
+.btn-ghost{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:8px 16px;border-radius:999px;font-size:13.5px;white-space:nowrap;
+  transition:.2s;
+}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.burger{
+  display:none;width:40px;height:40px;border:1px solid var(--line);
+  border-radius:11px;background:#fff;
+  flex-direction:column;justify-content:center;align-items:center;gap:4px;
+}
+.burger i{display:block;width:17px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
+.burger.open i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open i:nth-child(2){opacity:0}
+.burger.open i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== 通用 ===== */
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.sec{padding:60px 0}
+.sec.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:30px}
+.sec-head h2{font-size:clamp(21px,3vw,30px);letter-spacing:.5px}
+.sec-head .sub{color:var(--muted);font-size:14px;padding-bottom:4px}
+.kw{color:var(--accent);font-weight:600}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:2.5px;color:var(--accent-2);font-weight:700;
+  text-transform:uppercase;margin-bottom:12px;
+}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--accent)}
+.tag-pill{
+  display:inline-block;font-size:12px;padding:2px 10px;border-radius:999px;
+  background:#eaf1f5;color:var(--accent-2);margin-right:6px;
+}
+.tag-pill.orange{background:#ffeee4;color:#d3571f}
+.btn-main{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--accent);color:#fff;border:0;border-radius:999px;
+  padding:12px 26px;font-size:15px;font-weight:600;
+  box-shadow:0 10px 24px rgba(255,122,61,.28);transition:.2s;
+}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(255,122,61,.34)}
+.btn-line{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1.5px solid var(--ink);color:var(--ink);background:transparent;
+  border-radius:999px;padding:11px 24px;font-size:15px;font-weight:600;transition:.2s;
+}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:5px 12px;font-size:12.5px;color:var(--ink-2);transition:.2s;
+}
+.btn-mini:hover{border-color:var(--accent);color:var(--accent)}
+.btn-mini.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:.25s;min-width:0;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2d5e0}
+.muted{color:var(--muted);font-size:14px}
+
+/* ===== 首屏 4:6 大幅图文 ===== */
+.hero{padding:46px 0 56px;background:
+  radial-gradient(circle at 92% 8%,rgba(255,122,61,.13),transparent 46%),
+  radial-gradient(circle at 4% 82%,rgba(43,126,161,.13),transparent 42%),
+  var(--paper);
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:36px;align-items:center}
+.hero h1{
+  font-size:clamp(28px,4.2vw,48px);letter-spacing:1px;margin:10px 0 16px;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero .lead{font-size:15.5px;color:#3d5a6c;max-width:38em}
+.hero .intro{
+  margin-top:18px;padding-left:16px;border-left:3px solid var(--accent);
+  font-size:14px;color:var(--muted);
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+}
+.stat b{font-size:clamp(20px,2.6vw,27px);color:var(--ink);display:block;letter-spacing:.5px}
+.stat span{font-size:12.5px;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;border:1px solid #c8d8e2;
+  box-shadow:0 24px 60px rgba(21,42,58,.18);
+  aspect-ratio:16/11;background:#0d1d29;
+}
+.hero-visual .frame img{width:100%;height:100%;object-fit:cover}
+.hero-visual .float{
+  position:absolute;left:-14px;bottom:-18px;
+  background:#fff;border-radius:14px;padding:12px 16px;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;align-items:center;gap:12px;max-width:82%;
+}
+.live-dot{width:9px;height:9px;border-radius:50%;background:#e8412f;box-shadow:0 0 0 0 rgba(232,65,47,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(232,65,47,.55)}
+  70%{box-shadow:0 0 0 11px rgba(232,65,47,0)}
+  100%{box-shadow:0 0 0 0 rgba(232,65,47,0)}
+}
+.hero-visual .float strong{font-size:13.5px;display:block}
+.hero-visual .float small{font-size:12px;color:var(--muted)}
+
+/* ===== 焦点内容（一主三辅） ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:26px}
+.focus-main{
+  background:#0f2231;border-radius:20px;overflow:hidden;color:#eaf3f8;
+  position:relative;display:flex;flex-direction:column;
+}
+.focus-main figure{margin:0;aspect-ratio:16/9;overflow:hidden}
+.focus-main figure img{width:100%;height:100%;object-fit:cover}
+.focus-main .body{padding:22px 24px 24px}
+.focus-main h3{font-size:22px;margin-bottom:10px}
+.focus-main p{font-size:14px;color:#b9cfdd}
+.focus-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#9db8c8;margin:14px 0 16px}
+.focus-side{display:grid;gap:16px}
+.side-item{
+  display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;
+  transition:.22s;
+}
+.side-item:hover{border-color:var(--accent);transform:translateX(3px)}
+.side-item .thumb{aspect-ratio:1/1;border-radius:10px;overflow:hidden;background:#e8eff3}
+.side-item .thumb img{width:100%;height:100%;object-fit:cover}
+.side-item h4{font-size:15px;margin-bottom:6px}
+.side-item p{font-size:12.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ===== 视频列表 ===== */
+.video-list{display:grid;gap:16px}
+.video-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;
+  align-items:start;transition:.22s;min-width:0;
+}
+.video-item:hover{box-shadow:var(--shadow);border-color:#c2d5e0}
+.video-item h3{font-size:17.5px;margin-bottom:8px}
+.video-item h3 a:hover{color:var(--accent-2)}
+.video-item .desc{font-size:13.5px;color:#466172;margin-bottom:12px}
+.vi-tags{margin-bottom:10px}
+.vi-meta{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.vi-actions{display:flex;flex-direction:column;gap:8px;align-items:stretch;min-width:106px}
+.vi-feature{
+  grid-template-columns:minmax(0,240px) minmax(0,1fr) auto;
+  background:#fff;
+}
+.vi-feature figure{margin:0;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#e8eff3}
+.vi-feature figure img{width:100%;height:100%;object-fit:cover}
+.action-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:26px;align-items:start}
+.topic-lead{
+  background:linear-gradient(160deg,#1b3a4e,#152a3a 62%);color:#eaf3f8;
+  border-radius:20px;padding:28px;position:relative;overflow:hidden;
+}
+.topic-lead::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:190px;height:190px;
+  border-radius:50%;border:34px solid rgba(255,122,61,.22);
+}
+.topic-lead h3{font-size:22px;margin:10px 0 12px;position:relative}
+.topic-lead p{font-size:14px;color:#b6ccda;position:relative}
+.topic-status{
+  display:inline-flex;align-items:center;gap:7px;font-size:12.5px;
+  background:rgba(255,255,255,.12);padding:4px 12px;border-radius:999px;position:relative;
+}
+.topic-list{display:grid;gap:14px}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  transition:.22s;
+}
+.topic-card:hover{border-color:var(--accent-2);box-shadow:var(--shadow)}
+.topic-card h4{font-size:16px;margin-bottom:6px}
+.topic-card .sub{font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.topic-card ol{margin:0;padding-left:18px;font-size:13.5px;color:#3d5a6c}
+.topic-card ol li{margin-bottom:4px}
+
+/* ===== 作者区 双列简介 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;transition:.22s;
+}
+.author-card:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.avatar{
+  width:64px;height:64px;border-radius:18px;display:grid;place-items:center;
+  font-size:23px;font-weight:700;color:#fff;letter-spacing:1px;flex:none;
+}
+.avatar.a1{background:linear-gradient(135deg,#ff8a53,#e2561b)}
+.avatar.a2{background:linear-gradient(135deg,#3f97bd,#1d5a78)}
+.avatar.a3{background:linear-gradient(135deg,#5c9a72,#2f6347)}
+.avatar.a4{background:linear-gradient(135deg,#8b7bc4,#4b3d8c)}
+.avatar.a5{background:linear-gradient(135deg,#c98b3d,#8a5416)}
+.avatar.a6{background:linear-gradient(135deg,#4c6a8a,#22364a)}
+.author-card h3{font-size:16.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.role{font-size:11.5px;background:#eaf1f5;color:var(--accent-2);padding:2px 9px;border-radius:999px;font-weight:500}
+.author-stats{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:6px 0 8px}
+.author-card p{font-size:13px;color:#466172}
+.author-card .more{margin-top:10px}
+
+/* ===== 数据榜单（紧凑条目） ===== */
+.rank-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rank-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.rank-box h3{font-size:16px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.rank-box h3 span{font-size:11.5px;background:var(--ink);color:#fff;padding:2px 9px;border-radius:999px;font-weight:500}
+.rank-item{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed #e2ebf0;font-size:13.5px}
+.rank-item:last-child{border-bottom:0}
+.rank-item .no{
+  flex:none;width:20px;height:20px;border-radius:7px;background:#eaf1f5;color:var(--accent-2);
+  font-size:11.5px;font-weight:700;display:grid;place-items:center;
+}
+.rank-item .no.top{background:var(--accent);color:#fff}
+.rank-item b{display:block;font-weight:600;font-size:13.5px}
+.rank-item small{color:var(--muted);font-size:12px}
+
+/* ===== 评价 双列短评 ===== */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cmt{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  display:flex;gap:12px;min-width:0;
+}
+.cmt .avatar{width:40px;height:40px;border-radius:12px;font-size:15px;background:#8aa3b4}
+.cmt:nth-child(2n) .avatar{background:#c08a6a}
+.cmt:nth-child(3n) .avatar{background:#5f8a74}
+.cmt:nth-child(4n) .avatar{background:#7d7bb0}
+.cmt .who{font-size:13px;font-weight:600;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cmt .who em{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:400}
+.cmt .txt{font-size:13px;color:#466172;margin-top:4px}
+.stars{color:var(--accent);font-size:12px;letter-spacing:2px}
+
+/* ===== 企业动态 ===== */
+.news-list{display:grid;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:16px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  transition:.2s;min-width:0;
+}
+.news-item:hover{border-color:var(--accent-2)}
+.news-date{font-size:12.5px;color:var(--accent-2);font-weight:600;letter-spacing:.5px}
+.news-item h4{font-size:15px}
+.news-item p{font-size:12.5px;color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:10px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:0 18px;transition:.2s;
+}
+.faq details[open]{border-color:var(--accent)}
+.faq summary{
+  padding:15px 0;font-size:14.5px;font-weight:600;cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:19px;font-weight:400}
+.faq details[open] summary::after{content:"–"}
+.faq p{font-size:13.5px;color:#466172;padding:0 0 16px;border-top:1px dashed #e2ebf0;padding-top:12px}
+
+/* ===== 合作墙 ===== */
+.partner-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:18px 14px;text-align:center;font-size:13.5px;
+  display:flex;flex-direction:column;align-items:center;gap:8px;transition:.2s;
+}
+.partner:hover{border-color:var(--accent);transform:translateY(-3px)}
+.partner .ico{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:#eaf1f5;color:var(--accent-2);font-weight:700;font-size:15px;
+}
+.partner small{color:var(--muted);font-size:11.5px}
+
+/* ===== 关键词解析 ===== */
+.analysis{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px}
+.analysis h3{font-size:18px;margin:26px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
+.analysis h3:first-of-type{margin-top:8px}
+.analysis p{font-size:14.5px;color:#3d5a6c;margin-bottom:12px}
+.analysis .quote{
+  background:#f4f7f9;border-left:3px solid var(--accent-2);border-radius:0 12px 12px 0;
+  padding:14px 18px;font-size:13.5px;color:#466172;margin:16px 0;
+}
+
+/* ===== 页脚 ===== */
+footer.site{
+  background:var(--ink);color:#c6d7e2;padding:52px 0 26px;margin-top:20px;
+}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:30px}
+footer .brand .txt strong{color:#fff}
+footer .brand .txt span{color:#7f9bad}
+.foot-brand p{font-size:13px;color:#9db8c8;margin-top:12px;max-width:30em}
+.foot-col h4{font-size:14px;color:#fff;margin-bottom:12px;letter-spacing:1px}
+.foot-col ul li{margin-bottom:8px;font-size:13px}
+.foot-col ul li a{color:#9db8c8;transition:.2s}
+.foot-col ul li a:hover{color:var(--accent)}
+.foot-col .line{font-size:13px;color:#9db8c8;margin-bottom:7px}
+.copyright{
+  border-top:1px solid #27455a;margin-top:34px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12.5px;color:#7f9bad;
+}
+
+/* ===== 弹窗 / Toast / 回顶 ===== */
+.overlay{
+  position:fixed;inset:0;background:rgba(12,26,36,.55);backdrop-filter:blur(3px);
+  z-index:200;display:none;align-items:center;justify-content:center;padding:20px;
+}
+.overlay.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.3);position:relative;
+  animation:pop .24s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{font-size:19px;margin-bottom:6px}
+.modal .close{
+  position:absolute;right:14px;top:12px;border:0;background:#eef3f6;
+  width:32px;height:32px;border-radius:50%;font-size:16px;color:var(--ink);
+}
+.modal label{display:block;font-size:13px;color:var(--muted);margin:14px 0 6px}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;
+  font-family:inherit;font-size:14px;color:var(--ink);outline:0;background:#fbfdfe;
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal input:focus,.modal textarea:focus{border-color:var(--accent-2)}
+.modal .foot{margin-top:18px;display:flex;justify-content:flex-end;gap:10px}
+
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:13.5px;z-index:300;opacity:0;pointer-events:none;transition:.28s;
+  box-shadow:0 14px 36px rgba(0,0,0,.28);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--ink);color:#fff;font-size:18px;z-index:120;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+  display:grid;place-items:center;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  :root{--stick:104px}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .focus-grid,.topic-grid{grid-template-columns:1fr}
+  .rank-cols{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:10px 16px 16px;gap:2px;
+    box-shadow:0 18px 30px rgba(21,42,58,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:10px 12px}
+  nav.nav{position:relative;height:60px}
+  .burger{display:flex}
+  .search{display:none}
+  .nav-right .btn-ghost{display:none}
+  .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .author-grid,.cmt-grid{grid-template-columns:1fr}
+  .vi-feature{grid-template-columns:1fr}
+  .video-item{grid-template-columns:1fr}
+  .vi-actions{flex-direction:row;flex-wrap:wrap}
+  .partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .news-item{grid-template-columns:minmax(0,1fr);gap:6px}
+  .analysis{padding:24px 20px}
+}
+@media (max-width:560px){
+  .sec{padding:42px 0}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .hero-visual .float{left:8px;bottom:10px;position:static;margin-top:14px;max-width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .side-item{grid-template-columns:78px minmax(0,1fr)}
+  .author-card{grid-template-columns:56px minmax(0,1fr)}
+  .avatar{width:56px;height:56px;font-size:20px;border-radius:15px}
+  .notice .inner{padding:7px 14px}
+  .notice .roll-track li{font-size:12px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="stick-wrap">
+  <div class="notice" aria-label="官方公告">
+    <div class="inner">
+      <span class="tag">官方发布</span>
+      <div class="roll">
+        <ul class="roll-track">
+          <li>新条目：波兰8小时大赛第三赛段实况拍摄上线，双机位4K高清回放已开放</li>
+          <li>新增：2026冬季耐力赛拍摄报名通道开启，首批创作者席位 120 个</li>
+          <li>更新：《八小时跟拍手记》图文索引第 6 期发布，附拍摄点位攻略</li>
+          <li>提醒：12 月 8 日 20:00 官方直播复盘，创作者连麦答疑</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <header class="site">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#top">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.4" stroke="#ff7a3d" stroke-width="1.8"/><path d="M10 8.4l5.6 3.6L10 15.6z" fill="#ff7a3d"/></svg>
+        </span>
+        <span class="txt"><strong>极点影像</strong><span>ENDURANCE VISION</span></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">实况视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#rank">榜单</a>
+        <a href="#analysis">关键词解析</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助</a>
+      </div>
+      <div class="nav-right">
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="搜索赛事、实况、点位…" aria-label="站内搜索">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <button class="btn-ghost" id="openSubmit1" type="button">投稿入口</button>
+        <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false">
+          <i></i><i></i><i></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方网站 · 企业级视频品牌</span>
+        <h1 id="heroTitle">波兰8小时大赛比赛实况拍摄在线</h1>
+        <p class="lead">作为深耕耐力赛事影像的原创视频品牌，极点影像官方网站专注于波兰8小时大赛比赛实况拍摄在线直播与精品内容制作，把八小时里的每一次换挡、每一次补给和水雾中的超越，以高清、稳定的方式送到屏幕前。</p>
+        <p class="intro">我们由赛事摄制团队、纪录片导演与社区创作者共同组成，持续运营一条从赛道现场到客厅屏幕的完整内容链路，致力于为创作者与企业搭建高品质内容生态。</p>
+        <div class="hero-actions">
+          <a class="btn-main" href="#videos">观看实况视频
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
+          </a>
+          <button class="btn-line" id="openSubmit2" type="button">上传作品报名</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1,286</b><span>实况拍摄场次</span></div>
+          <div class="stat"><b>8.4 亿</b><span>累计播放时长（分钟）</span></div>
+          <div class="stat"><b>96.7%</b><span>用户口碑好评率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230d1d29'/%3E%3Cstop offset='0.55' stop-color='%231f3c50'/%3E%3Cstop offset='1' stop-color='%233a5f74'/%3E%3C/linearGradient%3E%3ClinearGradient id='road' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23223341'/%3E%3Cstop offset='1' stop-color='%23486374'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='640' cy='120' r='58' fill='%23ff7a3d' opacity='0.85'/%3E%3Ccircle cx='640' cy='120' r='96' fill='none' stroke='%23ff7a3d' stroke-width='2' opacity='0.35'/%3E%3Cpath d='M0 400 L200 330 L340 372 L520 300 L800 360 L800 550 L0 550z' fill='%23152a3a'/%3E%3Cpath d='M0 470 C180 430 320 500 520 452 C640 424 720 460 800 448 L800 550 L0 550z' fill='url(%23road)'/%3E%3Cpath d='M60 500 C200 468 330 520 500 480' stroke='%23ff7a3d' stroke-width='3' fill='none' opacity='0.8'/%3E%3Cpath d='M60 500 C200 468 330 520 500 480' stroke='%23ffffff' stroke-width='10' fill='none' opacity='0.06'/%3E%3Cg fill='%23e8f2f7' opacity='0.9'%3E%3Crect x='150' y='424' width='8' height='20' rx='2'/%3E%3Crect x='236' y='440' width='8' height='20' rx='2'/%3E%3Crect x='330' y='430' width='8' height='20' rx='2'/%3E%3Crect x='420' y='450' width='8' height='20' rx='2'/%3E%3C/g%3E%3Cg stroke='%23ff7a3d' stroke-width='3' fill='none' opacity='0.85'%3E%3Ccircle cx='300' cy='452' r='13'/%3E%3Ccircle cx='340' cy='452' r='13'/%3E%3Cpath d='M313 452 L330 452'/%3E%3Cpath d='M300 440 L306 428 L332 428'/%3E%3Cpath d='M340 440 L346 428 L372 428'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.14'%3E%3Crect x='40' y='60' width='120' height='6' rx='3'/%3E%3Crect x='40' y='78' width='78' height='6' rx='3'/%3E%3Crect x='40' y='96' width='96' height='6' rx='3'/%3E%3C/g%3E%3Ctext x='40' y='200' fill='%23ffffff' opacity='0.55' font-family='sans-serif' font-size='13' letter-spacing='5'%3E8 HOURS · TRACK CAM%3C/text%3E%3C/svg%3E" width="800" height="550" alt="波兰8小时大赛夜间赛道实况拍摄主视觉">
+        </div>
+        <div class="float">
+          <span class="live-dot" aria-hidden="true"></span>
+          <div>
+            <strong>第三赛段实况 · 正在回放</strong>
+            <small>双机位 4K · 官方正版授权</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 -->
+  <section class="sec alt" id="focus" aria-labelledby="focusTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">焦点推荐</span>
+          <h2 id="focusTitle">波兰8小时大赛比赛实况拍摄在线的焦点内容</h2>
+        </div>
+        <span class="sub">编辑部每周从 40 余条实况素材中选出值得反复观看的精品内容</span>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <figure>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='dusk' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffb37a'/%3E%3Cstop offset='0.45' stop-color='%23e2632f'/%3E%3Cstop offset='1' stop-color='%23402a2a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23dusk)'/%3E%3Ccircle cx='210' cy='150' r='68' fill='%23fff1d6' opacity='0.9'/%3E%3Cpath d='M0 320 L180 268 L340 310 L520 250 L680 300 L800 276 L800 450 L0 450z' fill='%232b1e24'/%3E%3Cpath d='M0 372 L800 340 L800 450 L0 450z' fill='%231a1418'/%3E%3Cg stroke='%23ffffff' stroke-width='4' stroke-dasharray='18 20' opacity='0.5'%3E%3Cpath d='M0 404 L800 372'/%3E%3C/g%3E%3Cg transform='translate(430,318)' fill='%23131820'%3E%3Ccircle cx='0' cy='30' r='20'/%3E%3Ccircle cx='62' cy='30' r='20'/%3E%3Cpath d='M-6 6 L52 2 L68 18 L58 -2 L12 -6z'/%3E%3Cpath d='M20 -6 L34 -26 L48 -6'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.7' font-family='sans-serif'%3E%3Ctext x='48' y='70' font-size='15' letter-spacing='6'%3E8H · SEGMENT 3%3C/text%3E%3Ctext x='48' y='96' font-size='12' letter-spacing='2' opacity='0.7'%3ELIVE CAPTURE / GIMBAL + 2 CAM%3C/text%3E%3C/g%3E%3C/svg%3E" width="800" height="450" alt="黄昏赛段骑行实况与摇臂机位拍摄画面">
+          </figure>
+          <div class="body">
+            <span class="tag-pill orange">重点推荐</span>
+            <h3>八小时里的第七次超越：第三赛段实况全记录</h3>
+            <p>从城市绕圈到河堤侧风，摄制组用两台稳定器与一台车拍机完整记录了主集团在 4 小时 12 分处的关键突围。片中保留了现场环境声与队车无线电原声，方便创作者拆解战术判断。</p>
+            <div class="focus-meta">
+              <span>作者：林岸 · 摄制组</span><span>时长 26:48</span><span>播放 42.6 万</span>
+            </div>
+            <div class="action-row">
+              <button class="btn-mini like-btn" type="button" data-count="9821">点赞 <span>9821</span></button>
+              <button class="btn-mini fav-btn" type="button">收藏</button>
+              <a class="btn-mini" href="#videos">进入实况列表</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-side">
+          <article class="side-item">
+            <div class="thumb">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect width='300' height='300' fill='%231f3c50'/%3E%3Cpath d='M0 200 L80 160 L150 196 L230 140 L300 176 L300 300 L0 300z' fill='%23245872'/%3E%3Crect x='40' y='60' width='10' height='96' rx='4' fill='%23ff7a3d'/%3E%3Ccircle cx='45' cy='52' r='13' fill='%23ff7a3d'/%3E%3Cpath d='M120 90 L200 90 L200 150 L120 150z' fill='none' stroke='%23cfe3ee' stroke-width='3'/%3E%3Cpath d='M130 160 L130 200' stroke='%23cfe3ee' stroke-width='3'/%3E%3C/svg%3E" width="300" height="300" alt="补给站机位与官方计时牌特写">
+            </div>
+            <div>
+              <h4>补给站机位：一杯水与 11 秒</h4>
+              <p>慢动作还原补给区的手递手交接，附拍摄点位标线。</p>
+            </div>
+          </article>
+          <article class="side-item">
+            <div class="thumb">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect width='300' height='300' fill='%230e2a33'/%3E%3Cg stroke='%237fc6a8' stroke-width='3' fill='none'%3E%3Cpath d='M30 240 C90 200 140 268 210 210 C250 176 270 190 290 170'/%3E%3Cpath d='M30 210 C90 172 140 236 210 180 C250 148 270 162 290 142' opacity='0.5'/%3E%3C/g%3E%3Cg fill='%23ff7a3d'%3E%3Ccircle cx='90' cy='214' r='7'/%3E%3Ccircle cx='164' cy='238' r='7'/%3E%3Ccircle cx='238' cy='190' r='7'/%3E%3C/g%3E%3Ctext x='30' y='60' fill='%237fc6a8' font-family='sans-serif' font-size='14' letter-spacing='3'%3ERIDER TRACK%3C/text%3E%3C/svg%3E" width="300" height="300" alt="车手轨迹数据与心率曲线可视化图">
+            </div>
+            <div>
+              <h4>数据回看：心率曲线如何讲完八小时</h4>
+              <p>把拍摄画面与功率、心率数据叠合，读懂节奏分配。</p>
+            </div>
+          </article>
+          <article class="side-item">
+            <div class="thumb">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect width='300' height='300' fill='%23362a2a'/%3E%3Cg fill='%23ffd9a8' opacity='0.9'%3E%3Ccircle cx='90' cy='120' r='18'/%3E%3Ccircle cx='90' cy='176' r='18'/%3E%3Ccircle cx='150' cy='148' r='18'/%3E%3Ccircle cx='210' cy='120' r='18'/%3E%3Ccircle cx='210' cy='176' r='18'/%3E%3C/g%3E%3Cg stroke='%23c98b3d' stroke-width='3'%3E%3Cpath d='M90 120 L150 148 L210 176' fill='none'/%3E%3Cpath d='M210 120 L150 148 L90 176' fill='none'/%3E%3C/g%3E%3Ctext x='24' y='250' fill='%23c98b3d' font-family='sans-serif' font-size='13' letter-spacing='2'%3EUI KIT PREVIEW%3C/text%3E%3C/svg%3E" width="300" height="300" alt="实况字幕与计时组件界面示意图">
+            </div>
+            <div>
+              <h4>实况字幕与计时组件的制作细节</h4>
+              <p>一套可复用的直播包装模板，含字号与安全区规范。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 实况视频列表 -->
+  <section class="sec" id="videos" aria-labelledby="videoTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">实况视频</span>
+          <h2 id="videoTitle">持续更新的实况视频与拍摄手记</h2>
+        </div>
+        <span class="sub" id="filterHint">共 6 条精品内容 · 支持搜索筛选</span>
+      </div>
+
+      <div class="video-list" id="videoList">
+        <article class="video-item vi-feature" data-key="起始 赛段 起跑 机位">
+          <figure>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23cfe3ee'/%3E%3Crect y='150' width='480' height='120' fill='%235f8a74'/%3E%3Cpath d='M0 190 L120 160 L260 186 L380 150 L480 176 L480 270 L0 270z' fill='%233a5a4c'/%3E%3Cg stroke='%23ffffff' stroke-width='6' opacity='0.75'%3E%3Cpath d='M20 220 L460 196' stroke-dasharray='26 18'/%3E%3C/g%3E%3Cg fill='%23e2561b'%3E%3Ccircle cx='150' cy='182' r='9'/%3E%3Ccircle cx='182' cy='178' r='9'/%3E%3Ccircle cx='214' cy='174' r='9'/%3E%3Ccircle cx='246' cy='170' r='9'/%3E%3C/g%3E%3Ctext x='26' y='52' fill='%232b4a3c' font-family='sans-serif' font-size='15' letter-spacing='4'%3ESTART LINE / 06:00%3C/text%3E%3C/svg%3E" width="480" height="270" alt="八小时大赛清晨起跑线与选手列队航拍画面">
+          </figure>
+          <div>
+            <span class="tag-pill orange">置顶</span>
+            <h3><a href="#videos">06:00 起跑线：波兰8小时大赛比赛实况拍摄在线开机全流程</a></h3>
+            <p class="desc">从清晨布机、白平衡校准到起跑哨声响起的三分钟，完整展示一场耐力赛实况开机的现场流程，附设备清单与机位坐标。</p>
+            <div class="vi-tags">
+              <span class="tag-pill">创作幕后</span><span class="tag-pill">实操流程</span><span class="tag-pill">机位攻略</span>
+            </div>
+            <div class="vi-meta"><span>作者：林岸</span><span>播放 38.2 万</span><span>点赞 1.2 万</span><span>收藏 5,406</span></div>
+          </div>
+          <div class="vi-actions">
+            <button class="btn-mini like-btn" type="button" data-count="12043">点赞 <span>12043</span></button>
+            <button class="btn-mini fav-btn" type="button">收藏</button>
+            <button class="btn-mini share-btn" type="button" data-title="06:00 起跑线：实况开机全流程">复制链接</button>
+          </div>
+        </article>
+
+        <article class="video-item" data-key="侧风 河堤 战术 突围">
+          <div>
+            <h3><a href="#videos">侧风下的取舍：河堤赛段三次集团分裂的实况复盘</a></h3>
+            <p class="desc">用俯拍机位与车拍镜头对照，解读河堤侧风区的位置选择，以及一次被忽略的提前补给如何改变结局。</p>
+            <div class="vi-tags"><span class="tag-pill">深度解析</span><span class="tag-pill">战术观察</span></div>
+            <div class="vi-meta"><span>作者：周慕之</span><span>播放 21.7 万</span><span>点赞 8,320</span><span>收藏 2,915</span></div>
+          </div>
+          <div class="vi-actions">
+            <button class="btn-mini like-btn" type="button" data-count="8320">点赞 <span>8320</span></button>
+            <button class="btn-mini fav-btn" type="button">收藏</button>
+            <button class="btn-mini share-btn" type="button" data-title="侧风下的取舍：河堤赛段复盘">复制链接</button>
+          </div>
+        </article>
+
+        <article class="video-item" data-key="补给 手记 器材 防抖">
+          <div>
+            <h3><a href="#videos">手持六小时：实况拍摄的防抖、收音与续航手记</a></h3>
+            <p class="desc">稳定器参数、无线麦防风毛套、备用电池轮换表，三位摄影师把八小时负重拍摄的经验拆成可以照抄的清单。</p>
+            <div class="vi-tags"><span class="tag-pill">教程干货</span><span class="tag-pill">拍摄装备</span></div>
+            <div class="vi-meta"><span>作者：周青禾</span><span>播放 16.4 万</span><span>点赞 6,702</span><span>收藏 3,418</span></div>
+          </div>
+          <div class="vi-actions">
+            <button class="btn-mini like-btn" type="button" data-count="6702">点赞 <span>6702</span></button>
+            <button class="btn-mini fav-btn" type="button">收藏</button>
+            <button class="btn-mini share-btn" type="button" data-title="手持六小时：实况拍摄手记">复制链接</button>
+          </div>
+        </article>
+
+        <article class="video-item" data-key="采访 队医 幕后 人物">
+          <div>
+            <h3><a href="#videos">队医帐篷里的八小时：一次不设提示卡的访谈实录</a></h3>
+            <p class="desc">镜头转向赛道边最安静的地方。队医、按摩师与志愿者讲述他们如何度过漫长的赛事日，真实、克制，也足够温暖。</p>
+            <div class="vi-tags"><span class="tag-pill">人物访谈</span><span class="tag-pill">真实记录</span></div>
+            <div class="vi-meta"><span>作者：陈叙</span><span>播放 13.9 万</span><span>点赞 5,486</span><span>收藏 1,873</span></div>
+          </div>
+          <div class="vi-actions">
+            <button class="btn-mini like-btn" type="button" data-count="5486">点赞 <span>5486</span></button>
+            <button class="btn-mini fav-btn" type="button">收藏</button>
+            <button class="btn-mini share-btn" type="button" data-title="队医帐篷里的八小时">复制链接</button>
+          </div>
+        </article>
+
+        <article class="video-item" data-key="城市 在地 夜景 空镜">
+          <div>
+            <h3><a href="#videos">赛道之外的城市：夜拍空镜与在地街区散步</a></h3>
+            <p class="desc">白天拍比赛，夜里拍城市。摄影组沿着赛道外围记录了老城广场、面包房与收摊的市集，给八小时之外留一点呼吸。</p>
+            <div class="vi-tags"><span class="tag-pill">城市探索</span><span class="tag-pill">在地文化</span></div>
+            <div class="vi-meta"><span>作者：许知遥</span><span>播放 11.2 万</span><span>点赞 4,930</span><span>收藏 2,061</span></div>
+          </div>
+          <div class="vi-actions">
+            <button class="btn-mini like-btn" type="button" data-count="4930">点赞 <span>4930</span></button>
+            <button class="btn-mini fav-btn" type="button">收藏</button>
+            <button class="btn-mini share-btn" type="button" data-title="赛道之外的城市：夜拍空镜">复制链接</button>
+          </div>
+        </article>
+
+        <article class="video-item" data-key="终段 冲刺 无人机 收官">
+          <div>
+            <h3><a href="#videos">最后 40 分钟：无人机与地面机位协同的终段实况</a></h3>
+            <p class="desc">当太阳落下、路灯亮起，终段冲刺的调度难度成倍上升。本片同步展示了空中与地面两路信号的切换节奏。</p>
+            <div class="vi-tags"><span class="tag-pill">行业观察</span><span class="tag-pill">信号调度</span></div>
+            <div class="vi-meta"><span>作者：林岸</span><span>播放 27.5 万</span><span>点赞 9,614</span><span>收藏 4,128</span></div>
+          </div>
+          <div class="vi-actions">
+            <button class="btn-mini like-btn" type="button" data-count="9614">点赞 <span>9614</span></button>
+            <button class="btn-mini fav-btn" type="button">收藏</button>
+            <button class="btn-mini share-btn" type="button" data-title="最后 40 分钟：终段实况">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section class="sec alt" id="topics" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">专题企划</span>
+          <h2 id="topicTitle">围绕八小时展开的专题与品牌企划</h2>
+        </div>
+        <span class="sub">每期围绕一个具体问题，持续更新不少于三条内容</span>
+      </div>
+
+      <div class="topic-grid">
+        <div class="topic-lead">
+          <span class="topic-status"><span class="live-dot" aria-hidden="true" style="width:7px;height:7px"></span>重点专题 · 更新中</span>
+          <h3>《八小时跟拍手记》</h3>
+          <p>把一场耐力赛事拆成 8 个时间切片，每一片都对应一种拍摄判断：光线、体力、情绪与叙事节奏。这是极点影像作为品牌长期深耕垂直领域的原创企划，也是很多创作者第一次理解“实况”与“直播”区别的入口。</p>
+          <p style="margin-top:12px;font-size:13px;opacity:.8">已更新 6 期 · 累计阅读 34.8 万</p>
+        </div>
+        <div class="topic-list">
+          <article class="topic-card">
+            <h4>专题一 · 日光段的曝光纪律</h4>
+            <p class="sub">状态：已完结 · 3 条内容</p>
+            <ol>
+              <li>从清晨蓝调到正午硬光，机内曲线的三次切换</li>
+              <li>反光板与柔光布在补给站通道的实战摆位</li>
+              <li>移动镜头中的高光保护与后期还原区间</li>
+            </ol>
+          </article>
+          <article class="topic-card">
+            <h4>专题二 · 黄昏与夜间的颜色管理</h4>
+            <p class="sub">状态：更新中 · 3 条内容</p>
+            <ol>
+              <li>路灯混合光源下的白平衡基准值实测</li>
+              <li>车拍灯组与赛道照明的色温妥协方案</li>
+              <li>暗部噪点控制与高清回放的交付标准</li>
+            </ol>
+          </article>
+          <article class="topic-card">
+            <h4>专题三 · 声音是实况的另一半</h4>
+            <p class="sub">状态：已完结 · 3 条内容</p>
+            <ol>
+              <li>环境声铺底与无线麦补录的双轨思路</li>
+              <li>摩托车跟拍的风噪治理与小蜜蜂固定</li>
+              <li>赛后采访段的环境还原与降噪边界</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵 -->
+  <section class="sec" id="authors" aria-labelledby="authorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">创作者矩阵</span>
+          <h2 id="authorTitle">把实况拍好的六位创作者</h2>
+        </div>
+        <span class="sub">他们来自摄制、剪辑、声音与内容策划不同岗位</span>
+      </div>
+
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="avatar a1">林</div>
+          <div>
+            <h3>林岸 <span class="role">首席摄影师</span></h3>
+            <div class="author-stats"><span>擅长：赛事机位调度</span><span>作品 96</span><span>粉丝 12.4 万</span></div>
+            <p>八年耐力赛事跟拍经验，主攻多机位协同与长时段稳定输出。习惯在赛前两小时走完整条拍摄动线，坚持把每一次开机的风险想在前头。他的作品强调“现场感优先”，主张减少炫技、保留可复用的判断经验，也是社区里最早分享机位坐标的作者之一。</p>
+            <div class="more"><button class="btn-mini author-more" type="button" data-name="林岸" data-info="首席摄影师，负责波兰8小时大赛比赛实况拍摄在线的多机位调度与交付标准制定，累计参与 96 场赛事拍摄。">查看简介</button></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar a2">周</div>
+          <div>
+            <h3>周慕之 <span class="role">内容编辑</span></h3>
+            <div class="author-stats"><span>擅长：战术拆解</span><span>作品 71</span><span>粉丝 8.7 万</span></div>
+            <p>前车队随队记录员，擅长把比赛中的位置选择、配速分配讲清楚。写稿前必看完整实况回放，习惯标注时间码，让读者能对着视频逐段核对。她坚持用可验证的细节说话，避免空泛的赞美，深受深度内容用户信赖。</p>
+            <div class="more"><button class="btn-mini author-more" type="button" data-name="周慕之" data-info="内容编辑，专注赛事战术与节奏分析，负责实况复盘栏目的选题与审校。">查看简介</button></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar a3">陈</div>
+          <div>
+            <h3>陈叙 <span class="role">纪录片导演</span></h3>
+            <div class="author-stats"><span>擅长：人物访谈</span><span>作品 58</span><span>粉丝 6.9 万</span></div>
+            <p>偏爱在喧嚣现场里寻找安静的人。他的访谈不设提示卡，通常只带一支麦克风与一个问题，把沉默也留在成片里。八小时大赛的队医帐篷系列正是他的代表作，被不少创作者当作人物短片的节奏范本反复拆解。</p>
+            <div class="more"><button class="btn-mini author-more" type="button" data-name="陈叙" data-info="纪录片导演，负责人物向内容创作，作品以真实克制的访谈风格著称。">查看简介</button></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar a4">周</div>
+          <div>
+            <h3>周青禾 <span class="role">技术作者</span></h3>
+            <div class="author-stats"><span>擅长：器材与后期</span><span>作品 64</span><span>粉丝 9.3 万</span></div>
+            <p>把设备参数写成能直接照抄的清单，是她在社区里最受欢迎的原因。稳定器调参、电池轮换表、收音防风方案，她都用实测数据给出区间而不是结论。近一年专注长时段拍摄的续航与散热问题，多篇攻略被新入行的摄影师收藏。</p>
+            <div class="more"><button class="btn-mini author-more" type="button" data-name="周青禾" data-info="技术作者，专注器材实测与后期流程，输出可执行的拍摄清单与规范。">查看简介</button></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar a5">许</div>
+          <div>
+            <h3>许知遥 <span class="role">城市影像作者</span></h3>
+            <div class="author-stats"><span>擅长：在地文化</span><span>作品 42</span><span>粉丝 5.6 万</span></div>
+            <p>拍比赛，也拍比赛所在的城市。她相信一场赛事的温度有一半在赛道之外：面包房的灯、收摊的市集、路边加油的老人。她的空镜素材常被同行借用做转场，也让她成为品牌在地文化内容的重要合作者。</p>
+            <div class="more"><button class="btn-mini author-more" type="button" data-name="许知遥" data-info="城市影像作者，负责在地文化空镜与城市散步系列内容。">查看简介</button></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar a6">郑</div>
+          <div>
+            <h3>郑一帆 <span class="role">声音设计</span></h3>
+            <div class="author-stats"><span>擅长：现场收音</span><span>作品 37</span><span>粉丝 4.1 万</span></div>
+            <p>从现场收音到成片混音一手包办，主张“声音决定临场感”。他会在赛前采集赛道底噪，建立可复用的环境声库，并把这套方法公开给社区。对新手最常被问的风噪问题，他给出了按风速分级的处理建议。</p>
+            <div class="more"><button class="btn-mini author-more" type="button" data-name="郑一帆" data-info="声音设计，负责现场收音与混音流程，长期维护赛道环境声素材库。">查看简介</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M14 数据榜单 -->
+  <section class="sec alt" id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">数据榜单</span>
+          <h2 id="rankTitle">实况内容热度榜与口碑榜</h2>
+        </div>
+        <span class="sub">数据统计截至 2026 年 12 月 1 日</span>
+      </div>
+      <div class="rank-cols">
+        <div class="rank-box">
+          <h3>热度榜 <span>近 7 日</span></h3>
+          <div class="rank-item"><span class="no top">1</span><div><b>最后 40 分钟：终段实况</b><small>播放 27.5 万 · 收藏 4,128</small></div></div>
+          <div class="rank-item"><span class="no top">2</span><div><b>06:00 起跑线开机全流程</b><small>播放 38.2 万 · 收藏 5,406</small></div></div>
+          <div class="rank-item"><span class="no top">3</span><div><b>侧风下的取舍：河堤复盘</b><small>播放 21.7 万 · 收藏 2,915</small></div></div>
+          <div class="rank-item"><span class="no">4</span><div><b>手持六小时防抖手记</b><small>播放 16.4 万 · 收藏 3,418</small></div></div>
+          <div class="rank-item"><span class="no">5</span><div><b>队医帐篷里的八小时</b><small>播放 13.9 万 · 收藏 1,873</small></div></div>
+        </div>
+        <div class="rank-box">
+          <h3>新人榜 <span>本月</span></h3>
+          <div class="rank-item"><span class="no top">1</span><div><b>田野</b><small>首作：夜拍空镜 · 播放 4.6 万</small></div></div>
+          <div class="rank-item"><span class="no top">2</span><div><b>梁小满</b><small>首作：补给站 11 秒 · 播放 3.9 万</small></div></div>
+          <div class="rank-item"><span class="no top">3</span><div><b>Nova_k</b><small>首作：赛道声音地图 · 播放 3.2 万</small></div></div>
+          <div class="rank-item"><span class="no">4</span><div><b>阿槐</b><small>首作：终点线后的十分钟 · 播放 2.8 万</small></div></div>
+          <div class="rank-item"><span class="no">5</span><div><b>老鹿</b><small>首作：赛事日交通攻略 · 播放 2.1 万</small></div></div>
+        </div>
+        <div class="rank-box">
+          <h3>口碑榜 <span>综合评分</span></h3>
+          <div class="rank-item"><span class="no top">1</span><div><b>队医帐篷里的八小时</b><small>9.6 分 · 真实度项满分</small></div></div>
+          <div class="rank-item"><span class="no top">2</span><div><b>手持六小时防抖手记</b><small>9.4 分 · 实用性项领跑</small></div></div>
+          <div class="rank-item"><span class="no top">3</span><div><b>06:00 起跑线开机全流程</b><small>9.3 分 · 结构清晰</small></div></div>
+          <div class="rank-item"><span class="no">4</span><div><b>赛道之外的城市</b><small>9.1 分 · 情绪共鸣强</small></div></div>
+          <div class="rank-item"><span class="no">5</span><div><b>侧风下的取舍</b><small>8.9 分 · 专业度高</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M15 关键词解析 -->
+  <section class="sec" id="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <div class="analysis">
+        <span class="eyebrow">深度解析</span>
+        <h2 id="analysisTitle" style="font-size:clamp(21px,3vw,29px);margin-bottom:16px">波兰8小时大赛比赛实况拍摄在线：一条内容链路的完整解析</h2>
+        <p>这个名字里其实藏着四层意思：地域、赛制、拍摄方式与观看形态。作为长期深耕耐力赛事影像的官方网站，我们把这条链路拆开讲清楚，既是对关键词的说明，也是给创作者的一份可执行参考。它并非单纯的“直播”，而是从现场拍摄、信号组织、后期整理到在线观看的完整服务。</p>
+
+        <h3>一、赛事形态：八小时意味着什么</h3>
+        <p>八小时不是随手写下的时长，而是赛制的核心变量。与常见的两小时以内比赛相比，长时段对拍摄提出了完全不同的要求：设备续航、人员轮班、存储容量、供电方案、乃至摄影师的体能预算，都必须按小时级别提前规划。我们通常把八小时拆成四个阶段：清晨的蓝调与起跑、上午的稳定集团、午后的疲劳与分化、黄昏到夜间的终段。每个阶段的光线、节奏和情绪都不同，内容呈现方式也应随之变化。</p>
+        <p>以起跑阶段为例，天光在二十分钟内可能变化两级，机内参数如果沿用固定设置，很容易出现前后色彩不一致的问题。我们的做法是在赛前完成一次完整的光线演练，记录每个时间节点的基准值，并把它写进现场交接表。这类细节不构成观看时的显性体验，却直接决定了成片的专业感。</p>
+
+        <h3>二、拍摄方式：实况不是一路开着机器</h3>
+        <p>很多人以为实况拍摄就是把相机架好、按下录制。实际上，真正的难点在于“选择”。一场八小时赛事可拍摄点众多：起点拱门、补给通道、河堤侧风区、转弯刹车点、终点冲刺区，每一处都有最佳的拍摄窗口。我们通常安排两台地面机位加一路车拍，并配备随时可移动的手持位，形成三角覆盖。机位之间通过时间码对齐，后期可以按秒级匹配多角度素材。</p>
+        <div class="quote">拍摄经验总结：先保证主视角完整，再追求变化。宁可少一个炫技镜头，也不要让关键赛段出现画面断档。这是我们内部反复强调的原则，也是内容口碑能够持续积累的原因。</div>
+        <p>收音同样被低估。八小时里的声音是分层的：车队的无线电、观众的呼喊、轮胎压过路面的摩擦、补给区的水声。我们习惯在赛前采集赛道底噪，建立环境声库，成片时以底噪铺底、现场声提亮，避免长时间单一音轨带来的疲劳。对于追求临场感的内容来说，声音做得好，观众才会真正相信“我在现场”。</p>
+
+        <h3>三、在线观看：从信号到屏幕的最后一段</h3>
+        <p>实况信号回传是整个链路里最容易被忽略的部分。长时段拍摄产生海量素材，如果回传带宽安排不当，观众看到的就是卡顿与模糊。我们的方案是分级上行：重点机位优先保证码率高清，机动机位适度压码，同时在午后低强度阶段做一次集中归档，把存储压力分散到全天。终端观看侧支持清晰度切换与进度记忆，方便用户按感兴趣的时间段回看。</p>
+        <p>在线形态的价值还在于可检索。一场八小时赛事如果只是完整回放，对创作者的可用性其实不高。因此我们会同步产出按主题切分的短片：战术复盘、机位手记、人物访谈、城市空镜。这些精品内容让实况从“一次性直播”变成可反复学习的素材库，也让品牌的影响力从赛事当天延伸到日常。</p>
+
+        <h3>四、内容生态：为什么需要持续运营</h3>
+        <p>赛事每年只有有限的几场，但创作的需求是全年持续的。我们为此建立了投稿与共创机制：创作者可以提交自己的实况素材与拍摄手记，经过编辑审校后进入官方栏目；社区则围绕选题、机位、器材展开讨论。这种结构让内容生态保持了真实的温度——既有专业团队的稳定输出，也有新人的第一支作品。</p>
+        <p>从品牌角度看，深耕垂直领域的意义不在于规模，而在于可信度。当一个官方网站能连续多年提供稳定、专业、可核对的赛事影像，用户自然会把它当作首选。我们更愿意把“行业领先”理解为一种被反复验证的日常：每一次开机、每一份交接表、每一条用户评论，都是这条链路的一部分。持续运营，才是品牌故事真正的结尾。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价 -->
+  <section class="sec alt" id="reviews" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">用户评价</span>
+          <h2 id="reviewTitle">来自社区创作者与观众的真实评价</h2>
+        </div>
+        <span class="sub">综合评分 4.9 / 5.0 · 共 3,182 条评价</span>
+      </div>
+      <div class="cmt-grid">
+        <article class="cmt">
+          <div class="avatar">何</div>
+          <div>
+            <div class="who">何同学 <em>独立摄影师</em> <span class="stars">★★★★★</span></div>
+            <p class="txt">跟着《手持六小时》那份清单准备了一次拍摄，稳定器参数基本照抄，成片抖动问题少了一大半。最难得的是作者把失败的经验也写进去了。</p>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar">苏</div>
+          <div>
+            <div class="who">苏意 <em>观众</em> <span class="stars">★★★★★</span></div>
+            <p class="txt">以前只在结果里看比赛，第一次因为实况里的环境声留下来看了八小时回放。补给站那段慢镜头真的很有力量。</p>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar">郑</div>
+          <div>
+            <div class="who">郑阿满 <em>赛事志愿者</em> <span class="stars">★★★★☆</span></div>
+            <p class="txt">队医帐篷那期看得挺感动，把我们平时说不清楚的工作拍出来了。唯一小建议是希望字幕字号再大一点，手机上看略小。</p>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar">梁</div>
+          <div>
+            <div class="who">梁小满 <em>新人创作者</em> <span class="stars">★★★★★</span></div>
+            <p class="txt">第一次投稿就被编辑给了详细修改意见，从剪辑节奏到标题都标了时间码。作为新人，这种反馈比流量更珍贵。</p>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar">N</div>
+          <div>
+            <div class="who">Nova_k <em>声音设计爱好者</em> <span class="stars">★★★★★</span></div>
+            <p class="txt">赛道环境声库公开这件事非常真诚。我拿来做自己的短片铺底，效果比素材网站买的还自然，说明是认真采集过的。</p>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar">老</div>
+          <div>
+            <div class="who">老鹿 <em>本地观众</em> <span class="stars">★★★★☆</span></div>
+            <p class="txt">城市空镜那期让我重新认识了自己住了十年的地方。希望以后能多一些赛道周边的在地内容，比如交通攻略就很实用。</p>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar">田</div>
+          <div>
+            <div class="who">田野 <em>摄影学生</em> <span class="stars">★★★★★</span></div>
+            <p class="txt">专题企划的结构很清晰，每期只解决一个问题。比起看零散的技巧视频，这种成体系的栏目更适合系统学习。</p>
+          </div>
+        </article>
+        <article class="cmt">
+          <div class="avatar">许</div>
+          <div>
+            <div class="who">许一 <em>品牌方工作人员</em> <span class="stars">★★★★★</span></div>
+            <p class="txt">合作过一次内容拍摄，从脚本会到交付都很守时，素材整理规范得让人放心。作为企业客户，我们最看重这种稳定。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 -->
+  <section class="sec" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">企业动态</span>
+          <h2 id="newsTitle">官方发布与近期更新</h2>
+        </div>
+        <span class="sub">更新日志 · 每月月末汇总一次</span>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">2026.11.28</span>
+          <div><h4>2026 冬季耐力赛拍摄报名开启，首批创作者席位 120 个</h4><p>面向社区创作者开放报名，提供机位坐标与现场指引，优秀作品进入官方专题。</p></div>
+          <button class="btn-mini open-submit" type="button">报名</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.11.20</span>
+          <div><h4>实况素材库升级：支持按时间码与赛段检索</h4><p>新增赛段标签与时间码跳转，高清回放下载同步开放授权通道。</p></div>
+          <button class="btn-mini share-btn" type="button" data-title="素材库升级公告">分享</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.11.09</span>
+          <div><h4>《八小时跟拍手记》第六期上线，附拍摄点位攻略</h4><p>本期聚焦黄昏到夜间的颜色管理，含实测白平衡参数表。</p></div>
+          <a class="btn-mini" href="#topics">查看专题</a>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.10.30</span>
+          <div><h4>与三家在地文化机构达成内容合作</h4><p>围绕城市影像与赛事文化展开长期共创，首批联合内容将于十二月播出。</p></div>
+          <a class="btn-mini" href="#partners">合作详情</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M11 合作品牌 -->
+  <section class="sec alt" id="partners" aria-labelledby="partnerTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">合作品牌</span>
+          <h2 id="partnerTitle">共同构建内容生态的合作伙伴</h2>
+        </div>
+        <span class="sub">长期合作 · 官方正版授权</span>
+      </div>
+      <div class="partner-grid">
+        <div class="partner"><span class="ico">赛道</span><b>北岸赛道运营</b><small>场地与安全支持</small></div>
+        <div class="partner"><span class="ico">光影</span><b>光影器材</b><small>设备与技术支持</small></div>
+        <div class="partner"><span class="ico">在地</span><b>在地文化社</b><small>城市影像共创</small></div>
+        <div class="partner"><span class="ico">声场</span><b>声场实验室</b><small>现场收音协作</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M12 FAQ -->
+  <section class="sec" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">帮助中心</span>
+          <h2 id="faqTitle">关于实况观看与拍摄报名的常见问题</h2>
+        </div>
+        <span class="sub">点击问题展开详情</span>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>比赛实况回放是完整八小时吗？</summary>
+          <p>官方提供完整回放与主题剪辑两个版本。完整回放保留现场环境声，主题剪辑按赛段拆分为十至三十分钟的短片，方便按需观看。清晰度支持多档切换。</p>
+        </details>
+        <details>
+          <summary>观看与下载是否需要授权？</summary>
+          <p>个人观看免费。用于二次创作或商业用途的高清素材，需要通过官方授权通道申请，页面会标注可用范围与署名要求，保障正版使用。</p>
+        </details>
+        <details>
+          <summary>创作者报名需要准备什么设备？</summary>
+          <p>具备稳定器、无线麦与备用电池即可报名基础席位。若参与重点机位，需要提供过往赛事拍摄作品以供审核，现场会统一发放机位指引。</p>
+        </details>
+        <details>
+          <summary>如何投稿自己的实况作品？</summary>
+          <p>通过页面内的投稿入口提交作品链接与简介，编辑会在五个工作日内反馈。入选作品将进入官方栏目，并获得相应的内容分成与署名展示。</p>
+        </details>
+        <details>
+          <summary>拍摄点位攻略会公开吗？</summary>
+          <p>会。每个赛段结束后，我们会在专题中更新点位坐标与最佳拍摄窗口，同时说明安全边界与观众通行规则，避免影响赛事正常进行。</p>
+        </details>
+        <details>
+          <summary>为什么强调现场声音？</summary>
+          <p>长时段画面容易让观众疲劳，而声音能持续提供临场信息。我们建立了赛道环境声素材库，并在成片中以真实收音为主，尽量保留现场质感。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.4" stroke="#ff7a3d" stroke-width="1.8"/><path d="M10 8.4l5.6 3.6L10 15.6z" fill="#ff7a3d"/></svg>
+          </span>
+          <span class="txt"><strong>极点影像</strong><span>ENDURANCE VISION</span></span>
+        </div>
+        <p>极点影像官方网站，专注波兰8小时大赛比赛实况拍摄在线服务与原创内容制作，是企业与创作者值得信赖的视频内容平台。</p>
+        <p style="margin-top:10px;font-size:12.5px;color:#7f9bad">持续运营 · 品质与口碑并重 · 用户至上</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">实况视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#rank">数据榜单</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>联系与投稿</h4>
+        <div class="line">邮箱：contact@jidian-vision.example</div>
+        <div class="line">合作：brand@jidian-vision.example</div>
+        <div class="line">工作时间：周一至周五 10:00–18:00</div>
+        <div style="margin-top:12px"><button class="btn-mini open-submit" type="button" style="background:transparent;border-color:#3a5a6f;color:#c6d7e2">投稿入口</button></div>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>极点影像官方网站 | 版权所有 | 持续运营中</span>
+      <span>备案号：沪ICP备 2026008866 号-3 · 网络文化经营许可</span>
+      <span>© 2026 极点影像 保留所有权利</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 通用弹窗 -->
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p class="muted" id="modalDesc">上传你的实况作品，编辑将在五个工作日内反馈。</p>
+    <div id="modalBody">
+      <label for="fieldName">你的昵称</label>
+      <input id="fieldName" type="text" placeholder="例如：林岸">
+      <label for="fieldLink">作品链接</label>
+      <input id="fieldLink" type="text" placeholder="粘贴高清作品地址">
+      <label for="fieldNote">一句话介绍</label>
+      <textarea id="fieldNote" placeholder="说说这条实况的机位、赛段或你想讲的故事"></textarea>
+    </div>
+    <div class="foot">
+      <button class="btn-mini" id="modalCancel" type="button">取消</button>
+      <button class="btn-main" id="modalOk" type="button" style="padding:9px 20px;font-size:14px">提交</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- Toast ---- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 移动端导航折叠 ---- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- 搜索筛选反馈 ---- */
+  var input = document.getElementById('searchInput');
+  var btnS = document.getElementById('searchBtn');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#videoList .video-item'));
+  var hint = document.getElementById('filterHint');
+  function doSearch(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var text = (it.textContent + ' ' + (it.getAttribute('data-key')||'')).toLowerCase();
+      var hit = !kw || text.indexOf(kw) !== -1;
+      it.style.display = hit ? '' : 'none';
+      if(hit) shown++;
+    });
+    hint.textContent = kw
+      ? '搜索“' + input.value.trim() + '” 命中 ' + shown + ' 条实况内容'
+      : '共 6 条精品内容 · 支持搜索筛选';
+    toast(kw ? (shown ? '已筛选出 ' + shown + ' 条相关内容' : '暂无匹配内容，试试“赛段”或“机位”') : '已恢复全部实况内容');
+  }
+  btnS.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+
+  /* ---- 点赞 / 收藏 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(b){
+    b.dataset.base = b.dataset.count || '0';
+    var base = parseInt(b.dataset.base, 10);
+    var liked = false;
+    var span = b.querySelector('span');
+    b.addEventListener('click', function(){
+      liked = !liked;
+      var cur = base + (liked ? 1 : 0);
+      if(span) span.textContent = cur;
+      b.classList.toggle('on', liked);
+      toast(liked ? '已点赞，谢谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(b){
+    var fav = false;
+    b.addEventListener('click', function(){
+      fav = !fav;
+      b.classList.toggle('on', fav);
+      b.textContent = fav ? '已收藏' : '收藏';
+      toast(fav ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---- 复制链接 / 分享 ---- */
+  document.querySelectorAll('.share-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var title = b.getAttribute('data-title') || '极点影像精选内容';
+      var link = 'https://jidian-vision.example/video';
+      var text = title + ' ' + link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('链接已复制，可分享给同好');
+        }).catch(function(){
+          toast('链接：' + link);
+        });
+      }else{
+        toast('链接已生成：' + link);
+      }
+    });
+  });
+
+  /* ---- 弹窗：投稿 / 作者简介 / 评论 ---- */
+  var overlay = document.getElementById('overlay');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalBody = document.getElementById('modalBody');
+  var submitBodyHTML = modalBody.innerHTML;
+  var submitTitle = modalTitle.textContent;
+  var submitDesc = modalDesc.textContent;
+  var lastFocus = null;
+
+  function openModal(title, desc, html, onOk){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalBody.innerHTML = html;
+    overlay.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    var ok = document.getElementById('modalOk');
+    ok.onclick = onOk || closeModal;
+    var close = document.getElementById('modalClose');
+    close.focus();
+  }
+  function closeModal(){
+    overlay.classList.remove('show');
+    document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  overlay.addEventListener('click', function(e){ if(e.target === overlay) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && overlay.classList.contains('show')) closeModal(); });
+
+  function openSubmit(){
+    modalTitle.textContent = submitTitle;
+    modalDesc.textContent = submitDesc;
+    modalBody.innerHTML = submitBodyHTML;
+    overlay.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('modalOk').onclick = function(){
+      var name = (document.getElementById('fieldName').value || '').trim();
+      var link = (document.getElementById('fieldLink').value || '').trim();
+      if(!name){ toast('请填写你的昵称'); return; }
+      if(!link){ toast('请填写作品链接'); return; }
+      closeModal();
+      toast('投稿已提交，编辑将在五个工作日内反馈');
+    };
+  }
+  ['openSubmit1','openSubmit2'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) el.addEventListener('click', openSubmit);
+  });
+  document.querySelectorAll('.open-submit').forEach(function(b){
+    b.addEventListener('click', openSubmit);
+  });
+
+  document.querySelectorAll('.author-more').forEach(function(b){
+    b.addEventListener('click', function(){
+      var name = b.getAttribute('data-name');
+      var info = b.getAttribute('data-info');
+      openModal(name, '创作者档案', '<p style="font-size:14px;color:#3d5a6c">' + info + '</p><p class="muted" style="margin-top:12px">如需合作，请通过页脚邮箱联系内容团队。</p>', closeModal);
+    });
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 滚动偏移补偿（吸顶高度） ---- */
+  function syncOffset(){
+    var stick = document.querySelector('.stick-wrap');
+    if(!stick) return;
+    var h = stick.offsetHeight + 12;
+    document.documentElement.style.setProperty('--stick', h + 'px');
+  }
+  window.addEventListener('load', syncOffset);
+  window.addEventListener('resize', syncOffset);
+  syncOffset();
+})();
+</script>
+</body>
+            </html>
